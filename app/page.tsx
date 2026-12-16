@@ -19,8 +19,8 @@ export default function HomePage() {
             {profile.name}
           </Link>
           <nav className="flex gap-4 text-sm [color:var(--secondary)]">
-            <a href="#publications" className="hover:[color:var(--main-dark-color)]">Publications</a>
             <a href="#education" className="hover:[color:var(--main-dark-color)]">Education</a>
+            <a href="#publications" className="hover:[color:var(--main-dark-color)]">Publications</a>
             {profile.cv && (
               <a href={profile.cv} target="_blank" rel="noopener noreferrer" className="hover:[color:var(--main-dark-color)]">CV</a>
             )}
@@ -66,6 +66,28 @@ export default function HomePage() {
           <p className="[color:var(--primary)]">{profile.researchInterests}</p>
         </div>
       </div>
+
+      {/* Education Section */}
+      <section id="education" className="max-w-4xl mx-auto mb-16 scroll-mt-8">
+        <h2 className="text-3xl font-bold mb-6">Education</h2>
+        <ul className="space-y-4">
+          {profile.education.map((edu) => (
+            <li key={`${edu.school}-${edu.degree}`} className="flex flex-col sm:flex-row sm:justify-between gap-1">
+              <div>
+                <p className="font-medium [color:var(--primary)]">
+                  {edu.school}
+                  <span className="font-normal text-sm [color:var(--Gray3)]"> · {edu.location}</span>
+                </p>
+                <p className="text-sm [color:var(--secondary)]">{edu.degree}</p>
+                {edu.details.map((line) => (
+                  <p key={line} className="text-sm [color:var(--secondary)]">{line}</p>
+                ))}
+              </div>
+              {edu.period && <p className="text-sm [color:var(--Gray3)] shrink-0">{edu.period}</p>}
+            </li>
+          ))}
+        </ul>
+      </section>
 
       {/* Publications Section */}
       <section id="publications" className="max-w-4xl mx-auto scroll-mt-8">
@@ -124,28 +146,6 @@ export default function HomePage() {
             </div>
           </div>
         ))}
-      </section>
-
-      {/* Education Section */}
-      <section id="education" className="max-w-4xl mx-auto mt-16 scroll-mt-8">
-        <h2 className="text-3xl font-bold mb-6">Education</h2>
-        <ul className="space-y-4">
-          {profile.education.map((edu) => (
-            <li key={`${edu.school}-${edu.degree}`} className="flex flex-col sm:flex-row sm:justify-between gap-1">
-              <div>
-                <p className="font-medium [color:var(--primary)]">
-                  {edu.school}
-                  <span className="font-normal text-sm [color:var(--Gray3)]"> · {edu.location}</span>
-                </p>
-                <p className="text-sm [color:var(--secondary)]">{edu.degree}</p>
-                {edu.details.map((line) => (
-                  <p key={line} className="text-sm [color:var(--secondary)]">{line}</p>
-                ))}
-              </div>
-              {edu.period && <p className="text-sm [color:var(--Gray3)] shrink-0">{edu.period}</p>}
-            </li>
-          ))}
-        </ul>
       </section>
     </div>
   );
