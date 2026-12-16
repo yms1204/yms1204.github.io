@@ -1,9 +1,30 @@
 {
   "name": "Yumin Song",
   "website": "https://yms1204.github.io",
-  "bio": "Hello! I'm <strong>Yumin Song</strong>, a PhD student at the [<span style=\"color: var(--main-dark-color)\">Human-Computer Interaction Lab</span>](http://hcil.snu.ac.kr) at [<span style=\"color: var(--main-dark-color)\">Seoul National University</span>](//snu.ac.kr), advised by Professor [<span style=\"color: var(--main-dark-color)\">Jinwook Seo</span>](http://hcil.snu.ac.kr/people/jinwook-seo). \n \nMy research interests lie in Human-AI Interaction and interactive system design, with a particular focus on supporting creative practices.",
+  "bio": "Hello! I'm <strong>Yumin Song</strong>, a PhD student at the [<span style=\"color: var(--main-dark-color)\">Human-Computer Interaction Lab</span>](http://hcil.snu.ac.kr) at [<span style=\"color: var(--main-dark-color)\">Seoul National University</span>](//snu.ac.kr), advised by Professor [<span style=\"color: var(--main-dark-color)\">Jinwook Seo</span>](http://hcil.snu.ac.kr/people/jinwook-seo).",
+  "researchInterests": "Human-AI interaction, interactive system design, and creativity support tools. I explore how AI-powered interfaces support creative exploration, focusing on how users interact with AI and manipulate interface elements to express and refine their ideas.",
   "position": "PhD student",
   "affiliation": "SNU, Korea",
+  "cv": "pdf/yumin-song-cv.pdf",
+  "education": [
+    {
+      "school": "Seoul National University",
+      "location": "Seoul, Korea",
+      "degree": "Graduate studies in Computer Science and Engineering",
+      "period": "Sep 2024 - Present",
+      "details": [
+        "Human-Computer Interaction Lab | Advisor: Professor Jinwook Seo",
+        "Current status: Ph.D. student"
+      ]
+    },
+    {
+      "school": "Seoul National University",
+      "location": "Seoul, Korea",
+      "degree": "B.S. in Electrical and Computer Engineering",
+      "period": "Mar 2019 - Aug 2024",
+      "details": []
+    }
+  ],
   "socials": {
     "mail": "ymsong@hcil.snu.ac.kr",
     "linkedin": "https://linkedin.com/in/yuminsong",
