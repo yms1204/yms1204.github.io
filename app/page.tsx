@@ -64,12 +64,16 @@ export default function HomePage() {
         {Publication.map((pub, i) => (
           <div key={i} className="flex gap-4 mb-8">
             <div className="pub-teaser">
-              {pub.teaser && (
+              {pub.teaser ? (
                 <img
                   src={pub.teaser}
                   alt={pub.title}
                   className="w-full h-full object-cover rounded"
                 />
+              ) : (
+                <div className="pub-teaser-placeholder" aria-hidden="true">
+                  {pub.series ?? pub.year}
+                </div>
               )}
             </div>
             <div>
