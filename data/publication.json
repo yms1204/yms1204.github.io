@@ -3,7 +3,7 @@
         "id": "2026-arXiv-TailVis",
         "authors": "<strong><u>Yumin Song</u></strong>, Seokhyeon Park, Soohyun Lee, Aeri Cho, Hyeon Jeon, John Joon Young Chung, and Jinwook Seo",
         "title": "TailVis: Expressive Chart Refinement Preserving Data-Binding Integrity",
-        "venue": "IEEE Transactions on Visualization and Computer Graphics, to be presented at 2026 IEEE Visualization and Visual Analytics.",
+        "venue": "IEEE Transactions on Visualization and Computer Graphics, presented at 2026 IEEE Visualization and Visual Analytics.",
         "series": "VIS '26",
         "year": 2026,
         "type": "Conference Full Paper",
@@ -62,7 +62,7 @@
         "type": "Conference Short Paper",
         "pdf": "pdf/2025-pvis.pdf",
         "teaser": "img/2025-Pvis-teaser.jpg",
-        "url": "https://ieeexplore.ieee.org/abstract/document/11021031?casa_token=cYuW4J5xjtwAAAAA:loi0H9wTJinaKAd9_T6KD5z2RR9s8-8OWXwCjiE0n9hHPg3OJf8Dc7ClvU3P1C05dAQg_f8tnQE"
+        "url": "https://ieeexplore.ieee.org/abstract/document/11021031"
     },
     {
         "id": "2025-CVPR-workshop",

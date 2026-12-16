@@ -29,7 +29,7 @@ export default function HomePage() {
             className="w-48 h-48 rounded-full object-cover mb-4 border border-gray-300 shadow-sm"
           />
           <h2 className="text-base font-medium mb-1 [color:var(--primary)]">{profile.position}</h2>
-          <p className="text-sm [color:(var(--secondary)] mb-3">{profile.affiliation}</p>
+          <p className="text-sm [color:var(--secondary)] mb-3">{profile.affiliation}</p>
 
           <div className="flex items-start space-x-3">
             <Link href={`mailto:${profile.socials.mail}`} aria-label="Email">
