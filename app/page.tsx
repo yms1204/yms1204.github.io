@@ -16,13 +16,14 @@ export default function HomePage() {
     <div className="max-w-4xl mx-auto px-4 py-8">
       {/* Header */}
       <header className="mb-12">
-        <div className="flex items-baseline justify-between gap-4">
+        <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2">
           <Link href="/" className="text-lg font-semibold [color:var(--main-dark-color)]">
             {profile.name}
           </Link>
-          <nav className="flex gap-4 text-sm [color:var(--secondary)]">
+          <nav className="flex flex-wrap gap-x-4 gap-y-1 text-sm [color:var(--secondary)]">
             <a href="#education" className="hover:[color:var(--main-dark-color)]">Education</a>
             <a href="#publications" className="hover:[color:var(--main-dark-color)]">Publications</a>
+            <a href="#playground" className="hover:[color:var(--main-dark-color)]">Playground</a>
             {profile.cv && (
               <a href={profile.cv} target="_blank" rel="noopener noreferrer" className="hover:[color:var(--main-dark-color)]">CV</a>
             )}
@@ -168,6 +169,35 @@ export default function HomePage() {
             </div>
           </div>
         ))}
+      </section>
+
+      <section id="playground" className="max-w-4xl mx-auto mb-16 mt-16 scroll-mt-8">
+        <h2 className="text-3xl font-bold mb-6">Playground</h2>
+        <div className="flex flex-col sm:flex-row gap-5 sm:items-center">
+          <a href="/playground/hcil/" className="sm:w-2/5 shrink-0" aria-label="Play HCIL Lab">
+            <img
+              src="/img/hcil-lab.webp"
+              alt="A researcher waving from a desk in the 3D lab"
+              width={1200}
+              height={720}
+              loading="lazy"
+              className="w-full rounded"
+            />
+          </a>
+          <div>
+            <h3 className="text-xl font-semibold mb-2">
+              <a href="/playground/hcil/" className="hover:underline">HCIL Lab</a>
+            </h3>
+            <p className="text-sm leading-relaxed mb-4 [color:var(--secondary)]">
+              I turned a phone video of our lab into a first-person game. Meet the fictional
+              lab crew, try a pull-up, or find out what happens if you jump out the window.
+            </p>
+            <div className="flex gap-5 text-sm font-medium [color:var(--main-dark-color)]">
+              <a href="/playground/hcil/?lang=en" className="hover:underline">Play in English</a>
+              <a href="/playground/hcil/?lang=ko" lang="ko" className="hover:underline">한국어로 플레이</a>
+            </div>
+          </div>
+        </div>
       </section>
     </div>
   );
