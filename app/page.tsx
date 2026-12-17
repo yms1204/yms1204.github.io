@@ -174,7 +174,7 @@ export default function HomePage() {
       <section id="playground" className="max-w-4xl mx-auto mb-16 mt-16 scroll-mt-8">
         <h2 className="text-3xl font-bold mb-6">Playground</h2>
         <div className="flex flex-col sm:flex-row gap-5 sm:items-center">
-          <a href="/playground/hcil/" className="sm:w-2/5 shrink-0" aria-label="Play HCIL Lab">
+          <div className="sm:w-2/5 shrink-0">
             <img
               src="/img/hcil-lab.webp"
               alt="A researcher waving from a desk in the 3D lab"
@@ -183,19 +183,20 @@ export default function HomePage() {
               loading="lazy"
               className="w-full rounded"
             />
-          </a>
+          </div>
           <div>
-            <h3 className="text-xl font-semibold mb-2">
-              <a href="/playground/hcil/" className="hover:underline">HCIL Lab</a>
-            </h3>
+            <h3 className="text-xl font-semibold mb-2">HCIL Lab</h3>
             <p className="text-sm leading-relaxed mb-4 [color:var(--secondary)]">
               I turned a phone video of our lab into a first-person game. Meet the fictional
               lab crew, try a pull-up, or find out what happens if you jump out the window.
             </p>
-            <div className="flex gap-5 text-sm font-medium [color:var(--main-dark-color)]">
-              <a href="/playground/hcil/?lang=en" className="hover:underline">Play in English</a>
-              <a href="/playground/hcil/?lang=ko" lang="ko" className="hover:underline">한국어로 플레이</a>
-            </div>
+            <a
+              href="/playground/hcil/"
+              lang="ko"
+              className="inline-flex items-center justify-center rounded-md px-5 py-2 text-sm font-medium text-white bg-[#4b5ea6] hover:opacity-90"
+            >
+              입장
+            </a>
           </div>
         </div>
       </section>
