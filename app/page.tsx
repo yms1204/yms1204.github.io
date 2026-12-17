@@ -3,11 +3,13 @@ import { FileText, ExternalLink, Github } from "lucide-react";
 import { FaSquareXTwitter } from "react-icons/fa6";
 import { IoMdMail } from "react-icons/io";
 import { IoLogoLinkedin } from "react-icons/io5";
+import { SiGooglescholar } from "react-icons/si";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import rehypeRaw from "rehype-raw";
 import profile from "../data/profile.json";
 import Publication from "../data/publication.json";
+import News from "../data/news.json";
 
 export default function HomePage() {
   return (
@@ -50,6 +52,9 @@ export default function HomePage() {
             <Link href={profile.socials.twitter} aria-label="Twitter">
               <FaSquareXTwitter className="h-5 w-5 [color:var(--secondary)] hover:[color:var(--main-color)]" />
             </Link>
+            <Link href={profile.socials.scholar} target="_blank" rel="noopener noreferrer" aria-label="Google Scholar">
+              <SiGooglescholar className="h-5 w-5 [color:var(--secondary)] hover:[color:var(--main-color)]" />
+            </Link>
           </div>
         </div>
 
@@ -66,6 +71,22 @@ export default function HomePage() {
           <p className="[color:var(--primary)]">{profile.researchInterests}</p>
         </div>
       </div>
+
+      {/* News Section */}
+      <section id="news" className="max-w-4xl mx-auto mb-16 scroll-mt-8">
+        <h2 className="text-3xl font-bold mb-6">News</h2>
+        <ul className="space-y-2">
+          {News.map((item, i) => (
+            <li key={i} className="flex gap-4 text-sm">
+              <span className="w-20 shrink-0 [color:var(--Gray3)]">{item.date}</span>
+              <span
+                className="news-text [color:var(--primary)]"
+                dangerouslySetInnerHTML={{ __html: item.text }}
+              />
+            </li>
+          ))}
+        </ul>
+      </section>
 
       {/* Education Section */}
       <section id="education" className="max-w-4xl mx-auto mb-16 scroll-mt-8">
@@ -111,6 +132,7 @@ export default function HomePage() {
               )}
             </div>
             <div>
+              {pub.series && <span className="venue-label">{pub.series}</span>}
               {pub.url ? (
                 <h3 className="font-medium mb-1">
                   <Link href={pub.url} target="_blank" rel="noopener noreferrer" className="[color:var(--primary)] hover:underline hover:[color:var(--main-dark-color)]">

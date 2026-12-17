@@ -128,10 +128,17 @@
 }
 
 .pub-teaser{
-  width: 160px;
-  height: 105px;
+  width: 220px;
+  height: 145px;
   flex-shrink: 0;
   object-fit: contain;
+}
+
+@media (max-width: 640px) {
+  .pub-teaser {
+    width: 160px;
+    height: 105px;
+  }
 }
 
 .pub-teaser:has(img) {
@@ -156,3 +163,21 @@
   font-size: 14px;
   font-weight: 600;
 }
+
+.venue-label {
+  display: inline-block;
+  margin-bottom: 0.35rem;
+  padding: 0.1rem 0.55rem;
+  border-radius: 999px;
+  background-color: #eef1ff;
+  color: var(--main-dark-color);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.news-text strong {
+  font-weight: 600;
+  color: var(--main-dark-color);
+}
+
