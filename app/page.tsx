@@ -10,27 +10,12 @@ import rehypeRaw from "rehype-raw";
 import profile from "../data/profile.json";
 import Publication from "../data/publication.json";
 import News from "../data/news.json";
+import SiteHeader from "./components/SiteHeader";
 
 export default function HomePage() {
   return (
     <div className="max-w-4xl mx-auto px-4 py-8">
-      {/* Header */}
-      <header className="mb-12">
-        <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2">
-          <Link href="/" className="text-lg font-semibold [color:var(--main-dark-color)]">
-            {profile.name}
-          </Link>
-          <nav className="flex flex-wrap gap-x-4 gap-y-1 text-sm [color:var(--secondary)]">
-            <a href="#education" className="hover:[color:var(--main-dark-color)]">Education</a>
-            <a href="#publications" className="hover:[color:var(--main-dark-color)]">Publications</a>
-            <a href="#playground" className="hover:[color:var(--main-dark-color)]">Playground</a>
-            {profile.cv && (
-              <a href={profile.cv} target="_blank" rel="noopener noreferrer" className="hover:[color:var(--main-dark-color)]">CV</a>
-            )}
-          </nav>
-        </div>
-        <div className="h-px w-full bg-gray-200 mt-2"></div>
-      </header>
+      <SiteHeader />
       {/* Top Section: Profile + Intro */}
       <div className="flex flex-col md:flex-row max-w-4xl mx-auto gap-12 mb-16">
         {/* Profile Section */}
@@ -171,32 +156,6 @@ export default function HomePage() {
         ))}
       </section>
 
-      <section id="playground" className="max-w-4xl mx-auto mb-16 mt-16 scroll-mt-8">
-        <h2 className="text-3xl font-bold mb-6">Playground</h2>
-        <a
-          href="/playground/hcil/"
-          className="group flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-5 focus-visible:outline-offset-4"
-        >
-          <div className="sm:w-2/5 shrink-0">
-            <img
-              src="/img/hcil-lab.webp"
-              alt=""
-              width={1200}
-              height={720}
-              loading="lazy"
-              className="w-full rounded"
-            />
-          </div>
-          <div>
-            <h3 className="text-lg font-semibold text-balance leading-snug mb-1 group-hover:underline decoration-[var(--main-dark-color)] underline-offset-4">
-              HCIL (Samsung Electronics SNU R&amp;D Center)
-            </h3>
-            <p className="text-sm leading-relaxed [color:var(--secondary)]">
-              Explore our lab in 3D.
-            </p>
-          </div>
-        </a>
-      </section>
     </div>
   );
 }
