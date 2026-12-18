@@ -173,11 +173,14 @@ export default function HomePage() {
 
       <section id="playground" className="max-w-4xl mx-auto mb-16 mt-16 scroll-mt-8">
         <h2 className="text-3xl font-bold mb-6">Playground</h2>
-        <div className="flex flex-col sm:flex-row gap-5 sm:items-center">
+        <a
+          href="/playground/hcil/"
+          className="group flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-5 focus-visible:outline-offset-4"
+        >
           <div className="sm:w-2/5 shrink-0">
             <img
               src="/img/hcil-lab.webp"
-              alt="A researcher waving from a desk in the 3D lab"
+              alt=""
               width={1200}
               height={720}
               loading="lazy"
@@ -185,20 +188,14 @@ export default function HomePage() {
             />
           </div>
           <div>
-            <h3 className="text-xl font-semibold mb-2">HCIL Lab</h3>
-            <p className="text-sm leading-relaxed mb-4 [color:var(--secondary)]">
-              I turned a phone video of our lab into a first-person game. Meet the fictional
-              lab crew, try a pull-up, or find out what happens if you jump out the window.
+            <h3 className="text-lg font-semibold text-balance leading-snug mb-1 group-hover:underline decoration-[var(--main-dark-color)] underline-offset-4">
+              HCIL (Samsung Electronics SNU R&amp;D Center)
+            </h3>
+            <p className="text-sm leading-relaxed [color:var(--secondary)]">
+              Explore our lab in 3D.
             </p>
-            <a
-              href="/playground/hcil/"
-              lang="ko"
-              className="inline-flex items-center justify-center rounded-md px-5 py-2 text-sm font-medium text-white bg-[#4b5ea6] hover:opacity-90"
-            >
-              입장
-            </a>
           </div>
-        </div>
+        </a>
       </section>
     </div>
   );
