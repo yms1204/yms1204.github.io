@@ -10,29 +10,29 @@ export default function PlaygroundPage() {
       <SiteHeader />
       <section className="max-w-4xl mx-auto mb-16">
         <h2 className="text-3xl font-bold mb-6">Playground</h2>
-        <a
-          href="/playground/hcil/"
-          className="group flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-5 focus-visible:outline-offset-4"
-        >
-          <div className="sm:w-2/5 shrink-0">
+        <div className="grid gap-5 sm:grid-cols-2 md:grid-cols-3">
+          <a
+            href="/playground/hcil/"
+            className="group flex flex-col overflow-hidden rounded-lg border border-gray-200 transition-shadow hover:shadow-md focus-visible:outline-offset-4"
+          >
             <img
               src="/img/hcil-lab.webp"
               alt=""
               width={1200}
               height={720}
               loading="lazy"
-              className="w-full rounded"
+              className="w-full aspect-[5/3] object-cover"
             />
-          </div>
-          <div>
-            <h3 className="text-lg font-semibold text-balance leading-snug mb-1 group-hover:underline decoration-[var(--main-dark-color)] underline-offset-4">
-              HCIL (Samsung Electronics SNU R&amp;D Center)
-            </h3>
-            <p className="text-sm leading-relaxed [color:var(--secondary)]">
-              Explore our lab in 3D.
-            </p>
-          </div>
-        </a>
+            <div className="p-4">
+              <h3 className="font-semibold text-balance leading-snug mb-1 group-hover:underline decoration-[var(--main-dark-color)] underline-offset-4">
+                HCIL (Samsung Electronics SNU R&amp;D Center)
+              </h3>
+              <p className="text-sm leading-relaxed [color:var(--secondary)]">
+                Explore our lab in 3D.
+              </p>
+            </div>
+          </a>
+        </div>
       </section>
     </div>
   );
