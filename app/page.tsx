@@ -64,7 +64,16 @@ export default function HomePage() {
         <ul className="space-y-2">
           {News.map((item, i) => (
             <li key={i} className="flex gap-4 text-sm">
-              <span className="w-20 shrink-0 [color:var(--Gray3)]">{item.date}</span>
+              <span className="w-20 shrink-0 tabular-nums [color:var(--Gray3)]">
+                {item.date.includes(" ") ? (
+                  <>
+                    <span className="inline-block w-[2.2em]">{`${item.date.split(" ")[0]} `}</span>
+                    {item.date.split(" ")[1]}
+                  </>
+                ) : (
+                  item.date
+                )}
+              </span>
               <span
                 className="news-text [color:var(--primary)]"
                 dangerouslySetInnerHTML={{ __html: item.text }}
