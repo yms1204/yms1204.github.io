@@ -16,7 +16,6 @@ export default function SiteHeader() {
           {profile.cv && (
             <a href={cvHref} target="_blank" rel="noopener noreferrer" className="hover:[color:var(--main-dark-color)]">CV</a>
           )}
-          <Link href="/playground/" className="hover:[color:var(--main-dark-color)]">Playground</Link>
         </nav>
       </div>
       <div className="h-px w-full bg-gray-200 mt-2"></div>
